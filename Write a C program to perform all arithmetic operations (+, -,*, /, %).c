@@ -1,33 +1,21 @@
 #include <stdio.h>
 
-int main()
-{
-    int a, b;
-    char choice;
+int main() {
+    int a, b;
 
-    printf("26P61A05X9 Enter first number: ");
-    scanf("%d", &a);
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
 
-    printf("Enter second number: ");
-    scanf("%d", &b);
+    printf("Addition:       %d + %d = %d\n", a, b, a + b);
+    printf("Subtraction:    %d - %d = %d\n", a, b, a - b);
+    printf("Multiplication: %d * %d = %d\n", a, b, a * b);
 
-    printf("Enter operator (+, -, *, /, %%): ");
-    scanf(" %c", &choice);
+    if (b != 0) {
+        printf("Division:       %d / %d = %d\n", a, b, a / b);
+        printf("Modulus:        %d %% %d = %d\n", a, b, a % b);
+    } else {
+        printf("Division and modulus are not possible with zero.\n");
+    }
 
-    switch (choice)
-    {
-        case '+':
-            printf("Addition = %d", a + b);
-            break;
-
-        case '-':
-            printf("Subtraction = %d", a - b);
-            break;
-
-        case '*':
-            printf("Multiplication = %d", a * b);
-            break;
-    }
-
-    return 0;
+    return 0;
 }
